@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2a126fac-1adf-4213-87c2-8128c0923a0f">
-    <img src="https://github.com/user-attachments/assets/652902bc-0535-4db7-a315-08615803b48a" alt="Kyrbeis logo: a stone pillar with three carved lines, a chisel and an amber wax seal on its capstone" width="140" height="202">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/logo-dark.png">
+    <img src="docs/images/logo-light.png" alt="Kyrbeis logo: a stone pillar with three carved lines, a chisel and an amber wax seal on its capstone" width="140" height="202">
   </picture>
   <br>
   Kyrbeis digests
@@ -22,7 +22,7 @@ Because this copy lives outside the database, even someone with full access to P
 
 The Kyrbeis API writes to this repository on its own. Nothing here is edited by hand.
 
-![An illustrated quarry town map: Agent Witness, Invoice Trail and kyrbeis-mcp feed kyrbeis-api, which writes to the kyrbeis-ledger pillar and Postgres; kyrbeis-anchoring carries seals to OpenTimestamps and Bitcoin; kyrbeis-mirror copies to a public git mirror; kyrbeis-verification checks it all](https://github.com/user-attachments/assets/875477c1-3d9d-4f2b-8c84-6961b6902909)
+![An illustrated quarry town map: Agent Witness, Invoice Trail and kyrbeis-mcp feed kyrbeis-api, which writes to the kyrbeis-ledger pillar and Postgres; kyrbeis-anchoring carries seals to OpenTimestamps and Bitcoin; kyrbeis-mirror copies to a public git mirror; kyrbeis-verification checks it all](docs/images/architecture.png)
 
 <p align="center"><i>This repository is the public git mirror in the map: kyrbeis-mirror writes here.</i></p>
 
